@@ -1,0 +1,8 @@
+# Packaging ignore for the rovo-dev plugin archive.
+#
+# Keep: plugin.json, README.md, icons/rovo-dev.svg.
+# Exclude: the evidence file (it is evidence for this draft, not plugin
+# content) and the inert launch fixtures (they are validation scaffolding,
+# not something a plugin loads).
+EVIDENCE.md
+fixtures/

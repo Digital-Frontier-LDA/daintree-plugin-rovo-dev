@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="Rovo Dev">
+  <!-- Original monochrome mark: a filled ring with a notched orbit and a solid
+       seed dot. No strokes or fills depend on colour: the host paints this as
+       a mask, so only shape and opacity count. -->
+  <g fill="currentColor">
+    <!-- ring: outer circle with a centred hole -->
+    <path fill-rule="evenodd" d="M12 2.5a9.5 9.5 0 1 0 0 19 9.5 9.5 0 0 0 0-19Zm0 4a5.5 5.5 0 1 1 0 11 5.5 5.5 0 0 1 0-11Z"/>
+    <!-- orbit wedge: a solid arc segment breaking the ring's symmetry -->
+    <path d="M12 2.5 14.6 5.3a7.5 7.5 0 0 1 2.5 1.7L15 8.8a5.5 5.5 0 0 0-1.7-1.3Z"/>
+    <!-- seed dot, inside the ring's hole -->
+    <circle cx="12" cy="12" r="2.4"/>
+  </g>
+</svg>
