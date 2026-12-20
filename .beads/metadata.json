@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "embedded",
+  "dolt_database": "daintree_plugin_rovo_dev",
+  "project_id": "b28b3429-1bf0-4c39-80fe-b56d168ddb3e"
+}
