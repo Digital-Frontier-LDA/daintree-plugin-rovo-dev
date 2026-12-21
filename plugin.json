@@ -1,7 +1,7 @@
 {
   "$schema": "https://raw.githubusercontent.com/daintreehq/daintree/65dbea3a71e9cf6dc4f312cea5387f400000689e/schemas/plugin.schema.json",
   "name": "digitalfrontier.rovo-dev",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "displayName": "Rovo Dev",
   "description": "Launch Atlassian Rovo Dev through ACLI as a named Daintree agent.",
   "tagline": "Rovo Dev CLI, registered as a Daintree agent.",
@@ -46,98 +46,6 @@
         }
       }
     ],
-    "recipes": [
-      {
-        "id": "probe",
-        "name": "Factory [rovo-dev]: Probe: brownfield DoD state",
-        "showInEmptyState": true,
-        "terminals": [
-          {
-            "type": "terminal",
-            "title": "factory rovo-dev probe",
-            "command": "harness2-factory probe --only rovo-dev",
-            "exitBehavior": "keep"
-          }
-        ]
-      },
-      {
-        "id": "local",
-        "name": "Factory [rovo-dev]: Local: pack+icon+install+preset+issue",
-        "showInEmptyState": false,
-        "terminals": [
-          {
-            "type": "terminal",
-            "title": "factory rovo-dev local",
-            "command": "harness2-factory local --only rovo-dev",
-            "exitBehavior": "keep"
-          }
-        ]
-      },
-      {
-        "id": "publish",
-        "name": "Factory [rovo-dev]: Publish: commit+public+release+catalog",
-        "showInEmptyState": false,
-        "terminals": [
-          {
-            "type": "terminal",
-            "title": "factory rovo-dev publish",
-            "command": "harness2-factory public --only rovo-dev --allow-public",
-            "exitBehavior": "keep"
-          }
-        ]
-      },
-      {
-        "id": "upstream-sync",
-        "name": "Factory [rovo-dev]: Upstream-sync: check latest shipped",
-        "showInEmptyState": false,
-        "terminals": [
-          {
-            "type": "terminal",
-            "title": "factory rovo-dev upstream-sync",
-            "command": "harness2-factory upstream-sync --only rovo-dev",
-            "exitBehavior": "keep"
-          }
-        ]
-      },
-      {
-        "id": "brownfield",
-        "name": "Factory [rovo-dev]: Brownfield: doc-vs-code survey + beads grooming",
-        "showInEmptyState": false,
-        "terminals": [
-          {
-            "type": "terminal",
-            "title": "factory rovo-dev brownfield",
-            "command": "harness2-factory brownfield run --only rovo-dev",
-            "exitBehavior": "keep"
-          }
-        ]
-      },
-      {
-        "id": "release-loop",
-        "name": "Factory [rovo-dev]: Release loop: groom->work->merge->cut->cleanup",
-        "showInEmptyState": false,
-        "terminals": [
-          {
-            "type": "terminal",
-            "title": "factory rovo-dev release-loop",
-            "command": "harness2-factory release all --only rovo-dev --allow-public",
-            "exitBehavior": "keep"
-          }
-        ]
-      },
-      {
-        "id": "report",
-        "name": "Factory [rovo-dev]: Fleet report",
-        "showInEmptyState": false,
-        "terminals": [
-          {
-            "type": "terminal",
-            "title": "factory rovo-dev report",
-            "command": "harness2-factory report",
-            "exitBehavior": "keep"
-          }
-        ]
-      }
-    ]
+    "recipes": []
   }
 }
